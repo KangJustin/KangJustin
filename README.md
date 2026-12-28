@@ -1,13 +1,14 @@
 <a href="https://justin-kang.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/scan-dark.svg"><img src="assets/scan-light.svg" width="100%" alt="Justin Kang, written as a 3D point cloud surrounded by five camera views, one per project. Robotics and applied AI, UC Berkeley."></picture></a>
 
-I'm Justin, a UC Berkeley student who builds robots that see and AI agents that act. This fall I'm a robotics intern at **Ambi Robotics**. Most of what's below started at a hackathon.
+I'm Justin, a UC Berkeley student who builds robots that see and AI agents that act. I'm a robotics intern at **Ambi Robotics**. Most of what's below started at a hackathon.
 
 **[Portfolio](https://justin-kang.vercel.app)** &nbsp;·&nbsp; **[justin-kang@berkeley.edu](mailto:justin-kang@berkeley.edu)**
 
 ## Capture: right now
 
-- Robotics intern at **Ambi Robotics**, fall 2026
-- Taking STAT 159 (Reproducible & Collaborative Data Science), IEOR 142A (Machine Learning & Data Analytics), ENGIN 183 (Technology Innovation & Entrepreneurship) and CW 11 (Public Speaking)
+- Robotics intern at **Ambi Robotics**, since fall 2026
+- Course coordinator for the Newton Lecture Series at Berkeley's **Sutardja Center (SCET)**
+- Just finished STAT 159 (Reproducible & Collaborative Data Science), IEOR 142A (Machine Learning & Data Analytics), ENGIN 183 (Technology Innovation & Entrepreneurship) and CW 11 (Public Speaking), fall 2026
 - Shipping small agentic tools between classes
 
 ## Reconstruct: things I've built
