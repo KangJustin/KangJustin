@@ -1,4 +1,4 @@
-<a href="https://justin-kang.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/scan-dark.svg"><img src="assets/scan-light.svg" width="100%" alt="Justin Kang, written as a 3D point cloud surrounded by five camera views, one per project. Robotics and applied AI, UC Berkeley."></picture></a>
+<a href="https://justin-kang.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/scan-dark.svg"><img src="assets/scan-light.svg" width="100%" alt="Justin Kang, written as a 3D point cloud surrounded by five camera views, each labeled with a project. Robotics and applied AI, UC Berkeley."></picture></a>
 
 I'm Justin, a UC Berkeley student who builds robots that see and AI agents that act. I'm a robotics intern at **Ambi Robotics**. Most of what's below started at a hackathon.
 
@@ -14,6 +14,14 @@ I'm Justin, a UC Berkeley student who builds robots that see and AI agents that 
 ## Reconstruct: things I've built
 
 <table>
+<tr>
+<td width="300"><a href="https://justin-kang.vercel.app/projects/stairmaster"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stairmaster-dark.svg"><img src="assets/stairmaster-light.svg" width="300" alt="Point-cloud sketch of a humanoid robot climbing a scanned staircase"></picture></a></td>
+<td><a href="https://justin-kang.vercel.app/projects/stairmaster"><b>Stair Master</b></a><br>RoboHouse Hack 2026 · 1st place, Humanoids track<br><br>A simulated Unitree G1 humanoid that climbs a phone scan of real house stairs: all 11 steps in 100 of 100 simulated tries. Not yet tested on a real robot.<br><br><code>PyTorch · PPO · MuJoCo Warp</code></td>
+</tr>
+<tr>
+<td width="300"><a href="https://justin-kang.vercel.app/projects/nextstop"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nextstop-dark.svg"><img src="assets/nextstop-light.svg" width="300" alt="Point-cloud sketch of a town house, a capybara and a speech bubble"></picture></a></td>
+<td><a href="https://justin-kang.vercel.app/projects/nextstop"><b>Next Stop</b></a><br>YC Consumer Mobile Hackathon 2026 · 3rd place<br><br>A cozy iOS game for learning Mandarin by living it: you listen, read and speak your way through a small river town, with every word from the official HSK exam list.<br><br><code>SpriteKit · SwiftUI · Convex</code></td>
+</tr>
 <tr>
 <td width="300"><a href="https://github.com/KangJustin/rc-excavator-scanner"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/rc-excavator-scanner-dark.svg"><img src="assets/rc-excavator-scanner-light.svg" width="300" alt="Point-cloud sketch of an RC excavator with boom, bucket and tracks labeled"></picture></a></td>
 <td><a href="https://github.com/KangJustin/rc-excavator-scanner"><b>RC Excavator Scanner</b></a><br>Act-a-thon · Actor Labs × Physical Intelligence<br><br>An RC excavator drives around an object and photographs it; the photos become a 3D mesh, measurements, and a parametric CAD model.<br><br><code>COLMAP · Open3D · FreeCAD · Python</code></td>
