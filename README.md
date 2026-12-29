@@ -21,7 +21,7 @@ Hi, I'm Justin. I'm a UC Berkeley student and a robotics intern at **Ambi Roboti
 </tr>
 </table>
 
-**[Oxford Driving School](https://justin-kang.vercel.app/projects/oxford)** is the little car on the road: the website and booking system for my family's driving school, live with real students.
+**[Oxford Driving School](https://justin-kang.vercel.app/projects/oxford)** is the little car on the road: the website and booking system for my family's driving school, live with real students. It includes a private admin where the office confirms bookings, sends reminders and sees every instructor's schedule. The code is private.
 
 Just outside town: [Flux](https://justin-kang.vercel.app/projects/flux), a voice agent for Ray-Ban glasses ([code](https://github.com/trigtbh/lahacks-26)) · [Skyline Transport](https://justin-kang.vercel.app/projects/skyline), a cleanroom gantry that took 2nd at the ASME CADathon · [BlastRadius](https://github.com/KangJustin/blastradius), which shows what breaks before you change a function
 
